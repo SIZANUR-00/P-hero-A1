@@ -143,6 +143,16 @@
     padding: 15px;
     margin: 10px;
 }
+.early-access {
+  text-align: center;
+  padding: 80px;
+  background: #f9fafb;
+}
+
+.small-text {
+  font-size: 14px;
+  color: #6b7280;
+}
 .footer {
     background-color: #0f172a;
     color: #ffffff;
