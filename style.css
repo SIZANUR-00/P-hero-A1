@@ -18,16 +18,61 @@
     font-weight: bold;
 }
 .btn1{
-    background-color: #30B868;
-    text-align: center;
-    border-radius: 4px;
+    background: #22c55e;
     color: white;
-    width: 164px;
-    height: 44px;
-    padding: 12px 16px;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
 }
 .btn1:hover{
     background-color:tomato;
     cursor: pointer;
 }
-
+.btn2{
+    font-size: 9px;
+    color: rgb(5, 135, 50);
+    border: 1px solid #d1d5db;
+    background: white;
+    padding: 5px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.btn-primary {
+    background: #22c55e;
+    color: white;
+     border: none;
+     padding: 10px 18px;
+     border-radius: 6px;
+     cursor: pointer;
+}
+.btn-primary:hover {
+     background: tomato;
+}
+.btn-outline {
+    color: white;
+    border: 1px solid #d1d5db;
+    background: transparent;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn-outline:hover {
+    background: #30B868;
+}
+.banner {
+  background: url("./assets/hero-bg.png") center/cover no-repeat;
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.banner-content {
+  background: rgba(0, 0, 0, 0.128);
+  padding: 40px;
+  color: white;
+}
+.banner span {
+  color: #22c55e;
+}
